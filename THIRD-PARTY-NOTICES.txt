@@ -35330,7 +35330,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ==============================================================================
-Sounds (132)
+Sounds (142)
 ==============================================================================
 
 Each sound the game plays, with where it came from and its licence, from each look's licenses.csv.
@@ -36258,6 +36258,76 @@ audio/solids/ui/refuse_04.ogg
   Source: https://bigsoundbank.com/knock-on-the-glass-door-2-s0320.html
   Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
   Changed: cut 1.079-1.242 s; low-pass 1200 Hz; fade in 4 ms, out 40 ms; high-pass 25 Hz (4th-order Butterworth); mono (channels averaged, or the louder kept where they cancel); normalised to -3 dBTP (4x oversampled); 48 kHz Ogg Vorbis, quality 0.6
+
+audio/solids/ui/cards/slide_01.ogg
+  Title: card-slide-1.ogg
+  Author: Kenney (www.kenney.nl)
+  Source: https://kenney.nl/assets/casino-audio
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: Cut to the card transient, filtered at 55 Hz, levelled, mono 48 kHz Vorbis
+
+audio/solids/ui/cards/slide_02.ogg
+  Title: card-slide-2.ogg
+  Author: Kenney (www.kenney.nl)
+  Source: https://kenney.nl/assets/casino-audio
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: Cut to the card transient, filtered at 55 Hz, levelled, mono 48 kHz Vorbis
+
+audio/solids/ui/cards/slide_04.ogg
+  Title: card-slide-4.ogg
+  Author: Kenney (www.kenney.nl)
+  Source: https://kenney.nl/assets/casino-audio
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: Cut to the card transient, filtered at 55 Hz, levelled, mono 48 kHz Vorbis
+
+audio/solids/ui/cards/slide_07.ogg
+  Title: card-slide-7.ogg
+  Author: Kenney (www.kenney.nl)
+  Source: https://kenney.nl/assets/casino-audio
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: Cut to the card transient, filtered at 55 Hz, levelled, mono 48 kHz Vorbis
+
+audio/solids/ui/cards/place_01.ogg
+  Title: card-place-1.ogg
+  Author: Kenney (www.kenney.nl)
+  Source: https://kenney.nl/assets/casino-audio
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: Cut to the card transient, filtered at 55 Hz, levelled, mono 48 kHz Vorbis
+
+audio/solids/ui/cards/place_02.ogg
+  Title: card-place-2.ogg
+  Author: Kenney (www.kenney.nl)
+  Source: https://kenney.nl/assets/casino-audio
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: Cut to the card transient, filtered at 55 Hz, levelled, mono 48 kHz Vorbis
+
+audio/solids/ui/cards/place_04.ogg
+  Title: card-place-4.ogg
+  Author: Kenney (www.kenney.nl)
+  Source: https://kenney.nl/assets/casino-audio
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: Cut to the card transient, filtered at 55 Hz, levelled, mono 48 kHz Vorbis
+
+audio/solids/ui/cards/shove_01.ogg
+  Title: card-shove-1.ogg
+  Author: Kenney (www.kenney.nl)
+  Source: https://kenney.nl/assets/casino-audio
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: Cut to the card transient, filtered at 55 Hz, levelled, mono 48 kHz Vorbis
+
+audio/solids/ui/cards/shove_03.ogg
+  Title: card-shove-3.ogg
+  Author: Kenney (www.kenney.nl)
+  Source: https://kenney.nl/assets/casino-audio
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: Cut to the card transient, filtered at 55 Hz, levelled, mono 48 kHz Vorbis
+
+audio/solids/ui/cards/fan_01.ogg
+  Title: card-fan-1.ogg
+  Author: Kenney (www.kenney.nl)
+  Source: https://kenney.nl/assets/casino-audio
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: Cut to the card transient, filtered at 55 Hz, levelled, mono 48 kHz Vorbis
 
 ------------------------------------------------------------------------------
 The text of CC0-1.0, the licence of the sounds that name it
