@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sunkensloppa</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0c0e17; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; outline: none; }
+  .overlay {
+    position: fixed; left: 12px; font: 14px/1.4 ui-monospace, monospace;
+    color: #e8e8f0; text-shadow: 0 1px 2px #000; pointer-events: none;
+  }
+  #status { top: 10px; }
+  #status[data-frame-status] {
+    width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Game. Number keys select a turret from your catalogue. Click ground to build or a compatible turret to fuse. Right click ground to move your drone. F9 rerolls for free. Escape opens the game menu and controls."></canvas>
+<div id="status" class="overlay">loading…</div>
+<script type="module">
+  const status = document.getElementById('status');
+  if (!navigator.gpu) {
+    status.textContent = 'This browser does not support WebGPU. Try a current Chrome or Edge.';
+  } else {
+    try {
+      const game = await import('./pkg/sloppa_td.js');
+      await game.default();
+    } catch (e) {
+      status.textContent = 'failed to start: ' + e;
+    }
+  }
+</script>
+</body>
+</html>
