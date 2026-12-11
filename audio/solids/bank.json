@@ -88,6 +88,10 @@
     "ui.item_let_go": { "bus": "ui", "priority": 100, "volume_db": -8, "layers": [
       {"files": ["ui/hover_01.ogg", "ui/hover_02.ogg", "ui/hover_03.ogg"], "pitch_semitones": -7}
     ] },
+    "ui.ready": { "bus": "ui", "priority": 100, "volume_db": -5, "layers": [
+      {"files": ["ui/click_01.ogg", "ui/click_02.ogg", "ui/click_03.ogg", "ui/click_04.ogg"], "volume_db": -3},
+      {"files": ["sfx/physical/impact_light_01.ogg", "sfx/physical/impact_light_02.ogg", "sfx/physical/impact_light_03.ogg", "sfx/physical/impact_light_04.ogg"], "volume_db": -2, "delay_ms": 50, "pitch_semitones": 2}
+    ] },
     "ui.chat": { "bus": "ui", "priority": 90, "volume_db": -12, "layers": [
       {"files": ["ui/hover_01.ogg", "ui/hover_02.ogg", "ui/hover_03.ogg"], "pitch_semitones": 4}
     ] },
@@ -204,6 +208,7 @@
     "talent.static_field": {"quiet": {"heard_by": ["lightning.static"]}},
     "talent.storm_attunement": {"quiet": {"by_parameter": "intensity"}},
     "trait.armoured": {"quiet": "on_purpose"},
+    "trait.flying": {"quiet": "log_only"},
     "spike.slam": {"quiet": {"heard_by": ["spike.slam_ring"]}},
     "spike.slam_ring": {"bus": "sfx.own", "priority": 85, "volume_db": -3, "merge_ms": 60, "full_level": 2, "drop_after": 4, "layers": [
       {"files": ["sfx/physical/impact_heavy_01.ogg", "sfx/physical/impact_heavy_02.ogg", "sfx/physical/impact_heavy_03.ogg", "sfx/physical/impact_heavy_04.ogg"], "pitch_semitones": -5, "ducks": "hit"},
@@ -260,6 +265,15 @@
     "trait.shielded": {"quiet": {"heard_by": ["shell.struck", "shell.broken"]}},
     "trait.splitter": {"quiet": {"heard_by": ["enemy.split"]}},
     "trait.swarm": {"quiet": "on_purpose"},
+    "trait.cinder": {"quiet": "log_only"},
+    "trait.rime": {"quiet": "log_only"},
+    "trait.static": {"quiet": "log_only"},
+    "trait.blight": {"quiet": "log_only"},
+    "status.rimed": {"quiet": "log_only"},
+    "status.surging": {"quiet": "log_only"},
+    "status.hastened": {"quiet": "log_only"},
+    "rime.wrap": {"quiet": "log_only"},
+    "blight.fume": {"quiet": "log_only"},
     "item.ricochet": {"quiet": {"heard_by": ["ricochet.bounce"]}},
     "ricochet.bounce": {"bus": "sfx.own", "priority": 70, "volume_db": -9, "full_level": 2, "drop_after": 4, "layers": [{"files": ["sfx/physical/impact_light_01.ogg", "sfx/physical/impact_light_02.ogg", "sfx/physical/impact_light_03.ogg", "sfx/physical/impact_light_04.ogg"], "pitch_semitones": 3}]},
     "ricochet.hit": {"quiet": {"heard_by": ["ricochet.bounce"]}},
