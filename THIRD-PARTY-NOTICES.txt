@@ -35563,10 +35563,17 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ==============================================================================
-Sounds (402)
+Sounds (473)
 ==============================================================================
 
 Each sound the game plays, with where it came from and its licence, from each look's licenses.csv.
+
+audio/solids/ambience/belfry.ogg
+  Title: Wind from inside #1
+  Author: Joseph SARDIN, BigSoundBank.com
+  Source: https://bigsoundbank.com/wind-from-inside-1-s1714.html
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: 16 to 55 s, 55 to 1900 Hz, 3 s loop overlap, 0 s tail fade, -40 LUFS, Vorbis
 
 audio/solids/ambience/creek_1.ogg
   Title: Trickling Waterfall
@@ -35581,6 +35588,13 @@ audio/solids/ambience/creek_2.ogg
   Source: https://www.zapsplat.com/sound-effect-packs/trickling-waterfall/
   Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
   Changed: zapsplat_nature_waterfall_ambience_trickling_water_rocks_water_drips_into_pool_birds_sc_qld_australia_104366.wav, source 4.0000 to 57.0000 s, stereo 48 kHz, high-pass 120 Hz, low-pass 6900 Hz, 3.000 s equal-power loop overlap, target -36 LUFS, ceiling -3 dBTP, Ogg Vorbis
+
+audio/solids/ambience/stone_vault.ogg
+  Title: Internal ambience of church, quiet, few people move around
+  Author: Felix Blume
+  Source: https://www.zapsplat.com/music/internal-ambience-of-church-quiet-few-people-move-around/
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: felix_blume_public_places_church_internal_ambience_quiet_few_people_move_around.wav, 46.60000 to 55.3500 s, 65 to 2300 Hz, 1.45 s equal-power overlap, target -41 LUFS, 48 kHz Vorbis
 
 audio/solids/ambience/trees_1.ogg
   Title: Wind Blowing Trees Sound Pack
@@ -35603,6 +35617,13 @@ audio/solids/ambience/trees_3.ogg
   Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
   Changed: zapsplat_nature_wind_trees_forest_light_insects_summer_australia_001_27859.wav, source 18.0000 to 99.0000 s, stereo 48 kHz, high-pass 60 Hz, low-pass 7900 Hz, 3.000 s equal-power loop overlap, target -32 LUFS, ceiling -3 dBTP, Ogg Vorbis
 
+audio/solids/music/clocktower/the-clockmakers-lament.ogg
+  Title: The Clockmaker's Lament
+  Author: Supplied by the project owner
+  Source: the-clockmakers-lament.ogg
+  Licence: Owner-supplied for use in Blood Clocktower, 
+  Changed: Original Ogg Vorbis, unmodified
+
 audio/solids/music/level/elevation.ogg
   Title: Elevation – rhythmic ambient atmospheric downtempo fps game instrumental
   Author: SyncMusicTracks
@@ -35610,12 +35631,12 @@ audio/solids/music/level/elevation.ogg
   Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
   Changed: music_smt_Elevation_044.wav, source 8.0000 to 74.8110 s, stereo 48 kHz, high-pass 35 Hz, low-pass 12500 Hz, 1.000 s equal-power loop overlap, target -28.5 LUFS, ceiling -3 dBTP, Ogg Vorbis
 
-audio/solids/music/menu/darkness.ogg
-  Title: When Darkness Falls – dark, ominous and droning underscore, dark and airy, pads, noises, good for horror, drama, tension, crime and more
-  Author: Dark Harmonics
-  Source: https://www.zapsplat.com/music/when-darkness-falls-dark-ominous-and-droning-underscore-dark-and-airy-pads-noises-good-for-horror-drama-tension-crime-and-more/
-  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
-  Changed: music_dark_harmonics_When_Darkness_Falls_200.wav, source 3.0000 to 94.0000 s, stereo 48 kHz, high-pass 30 Hz, low-pass 13500 Hz, 3.500 s equal-power loop overlap, target -28 LUFS, ceiling -3 dBTP, Ogg Vorbis
+audio/solids/music/menu/enterthesunkenslop.ogg
+  Title: Enter the Sunken Slop
+  Author: Supplied by the project owner
+  Source: enterthesunkenslop.mp3
+  Licence: Owner-supplied for the game menu, 
+  Changed: Original SHA-256 2c949a73b2ddc58ba15e58ea0e1f7d97b767fb0c90bc8bacff1acc2de5c589b6, full stereo track at 48 kHz, -15.075 dB gain, 5 ms and 50 ms edge fades, Ogg Vorbis
 
 audio/solids/music/stingers/clear_bell.ogg
   Title: Large church bell chimes 6 o’clock
@@ -35658,6 +35679,482 @@ audio/solids/music/stingers/warning.ogg
   Source: https://www.zapsplat.com/sound-effect-packs/dramatic-orchestra/
   Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
   Changed: zapsplat_sound_design_cinematic_orchestral_dramatic_horn_ensemble_crescendo_stab_into_tension_filled_droning_strings_tail_64012.wav, source 0.1000 to 4.7000 s, stereo 48 kHz, high-pass 40 Hz, low-pass 6100 Hz, raised-cosine attack 0.045 s and release 1.100 s, target -24 LUFS, ceiling -4 dBTP, Ogg Vorbis
+
+audio/solids/sfx/belfry/blood_drain_01.ogg
+  Title: Slime Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/slime/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_cartoon_slime_gurgle_bubble_48198.wav, 0.47000 to 1.1560 s, 88 to 3100 Hz, 0.013 s attack and 0.160 s release, target -27 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/blood_drain_02.ogg
+  Title: Slime Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/slime/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_cartoon_slime_gurgle_deep_bubbles_50316.wav, 1.11300 to 1.8590 s, 88 to 3100 Hz, 0.013 s attack and 0.160 s release, target -27 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/blood_drain_03.ogg
+  Title: Slime Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/slime/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_cartoon_slime_gurgle_dribble_pop_48199.wav, 0.34000 to 1.1700 s, 88 to 3100 Hz, 0.013 s attack and 0.160 s release, target -27 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/blood_drain_04.ogg
+  Title: Slime Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/slime/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_cartoon_slime_squelch_gurgle_drain_54621.wav, 1.42400 to 2.1200 s, 88 to 3100 Hz, 0.013 s attack and 0.160 s release, target -27 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/blood_drop_01.ogg
+  Title: Slime Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/slime/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_cartoon_slime_drip_001_48935.wav, 0.05083 to 0.2650 s, 105 to 3800 Hz, 0.002 s attack and 0.069 s release, target -29 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/blood_drop_02.ogg
+  Title: Slime Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/slime/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_cartoon_slime_drip_002_48936.wav, 0.03358 to 0.2060 s, 105 to 3800 Hz, 0.002 s attack and 0.055 s release, target -29 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/blood_drop_03.ogg
+  Title: Slime Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/slime/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_cartoon_slime_drip_14614.wav, 0.00652 to 0.3400 s, 105 to 3800 Hz, 0.002 s attack and 0.107 s release, target -29 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/blood_drop_04.ogg
+  Title: Slime Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/slime/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_cartoon_slime_gloop_drip_fall_hit_surface_14616.wav, 0.02519 to 0.2650 s, 105 to 3800 Hz, 0.002 s attack and 0.077 s release, target -29 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/blood_feed_01.ogg
+  Title: Slime Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/slime/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_cartoon_slime_movement_short_deep_bubbling_001_48714.wav, 0.35500 to 1.0770 s, 70 to 2450 Hz, 0.013 s attack and 0.160 s release, target -28 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/blood_feed_02.ogg
+  Title: Slime Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/slime/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_cartoon_slime_movement_short_deep_bubbling_002_48715.wav, 0.85500 to 1.5850 s, 70 to 2450 Hz, 0.013 s attack and 0.160 s release, target -28 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/blood_feed_03.ogg
+  Title: Slime Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/slime/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_cartoon_slime_movement_short_deep_bubbling_003_48716.wav, 0.13500 to 0.9380 s, 70 to 2450 Hz, 0.013 s attack and 0.160 s release, target -28 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/blood_slap_01.ogg
+  Title: Slime Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/slime/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_cartoon_slime_hit_002_89575.wav, 0.04329 to 0.4150 s, 64 to 3200 Hz, 0.002 s attack and 0.119 s release, target -25 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/blood_slap_02.ogg
+  Title: Slime Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/slime/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_cartoon_slime_hit_005_89578.wav, 0.01673 to 0.4500 s, 64 to 3200 Hz, 0.002 s attack and 0.139 s release, target -25 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/blood_slap_03.ogg
+  Title: Slime Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/slime/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_cartoon_slime_hit_009_89582.wav, 0.03671 to 0.4470 s, 64 to 3200 Hz, 0.002 s attack and 0.131 s release, target -25 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/coffin_joint_01.ogg
+  Title: Wood Squeaks Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/wood-squeaks/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_foley_wood_squeak_creak_002.wav, 0.02294 to 0.2700 s, 90 to 2900 Hz, 0.002 s attack and 0.079 s release, target -28 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/coffin_joint_02.ogg
+  Title: Wood Squeaks Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/wood-squeaks/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_foley_wood_squeak_creak_005.wav, 0.02767 to 0.2860 s, 90 to 2900 Hz, 0.002 s attack and 0.083 s release, target -28 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/coffin_joint_03.ogg
+  Title: Wood Squeaks Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/wood-squeaks/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_foley_wood_squeak_creak_008.wav, 0.04944 to 0.2570 s, 90 to 2900 Hz, 0.002 s attack and 0.066 s release, target -28 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/escapement_01.ogg
+  Title: Old mechanical clock, tick tock 1
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/old-mechanical-clock-tick-tock-1/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: household_clock_tick_old_mechanical_001_71575.wav, 0.94523 to 1.1900 s, 120 to 3100 Hz, 0.002 s attack and 0.078 s release, target -27 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/escapement_02.ogg
+  Title: Old mechanical clock, tick tock 1
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/old-mechanical-clock-tick-tock-1/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: household_clock_tick_old_mechanical_001_71575.wav, 2.77715 to 3.0250 s, 120 to 3100 Hz, 0.002 s attack and 0.079 s release, target -27 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/escapement_03.ogg
+  Title: Old mechanical clock, tick tock 1
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/old-mechanical-clock-tick-tock-1/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: household_clock_tick_old_mechanical_001_71575.wav, 6.44096 to 6.6870 s, 120 to 3100 Hz, 0.002 s attack and 0.079 s release, target -27 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/escapement_04.ogg
+  Title: Old mechanical clock, tick tock 1
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/old-mechanical-clock-tick-tock-1/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: household_clock_tick_old_mechanical_001_71575.wav, 11.93667 to 12.1800 s, 120 to 3100 Hz, 0.002 s attack and 0.078 s release, target -27 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/flywheel_01.ogg
+  Title: Steampunk Machinery and Mechanisms Sound Pack
+  Author: Slava Pogorelsky
+  Source: https://www.zapsplat.com/sound-effect-packs/steampunk-machinery-and-mechanisms/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: MACHInd_Rotating Vintage Mechanism Sequence 46_Slava Pogorelsky_SVMM.wav, 0.07000 to 1.2400 s, 70 to 3000 Hz, 0.013 s attack and 0.160 s release, target -28 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/flywheel_02.ogg
+  Title: Steampunk Machinery and Mechanisms Sound Pack
+  Author: Slava Pogorelsky
+  Source: https://www.zapsplat.com/sound-effect-packs/steampunk-machinery-and-mechanisms/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: MECHGear_Vintage Friction Mechanical Texture 23_Slava Pogorelsky_SVMM.wav, 0.10800 to 1.3250 s, 70 to 3000 Hz, 0.013 s attack and 0.160 s release, target -28 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/flywheel_03.ogg
+  Title: Steampunk Machinery and Mechanisms Sound Pack
+  Author: Slava Pogorelsky
+  Source: https://www.zapsplat.com/sound-effect-packs/steampunk-machinery-and-mechanisms/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: MECHGear_Steampunk Heavy Mechanical Movement 01_Slava Pogorelsky_SVMM.wav, 0.25000 to 1.4250 s, 70 to 3000 Hz, 0.013 s attack and 0.160 s release, target -28 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/glass_01.ogg
+  Title: Chimes "dream" #2
+  Author: Joseph SARDIN, BigSoundBank.com
+  Source: https://bigsoundbank.com/chimes-dream-2-s2080.html
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: 0.18 to 1.1 s, 245 to 5300 Hz, 0 s loop overlap, 0.47 s tail fade, -29 LUFS, Vorbis
+
+audio/solids/sfx/belfry/glass_02.ogg
+  Title: Chimes "dream" #3
+  Author: Joseph SARDIN, BigSoundBank.com
+  Source: https://bigsoundbank.com/chimes-dream-3-s2081.html
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: 0.18 to 1.1 s, 245 to 5300 Hz, 0 s loop overlap, 0.47 s tail fade, -29 LUFS, Vorbis
+
+audio/solids/sfx/belfry/glass_03.ogg
+  Title: Chimes "Dream" #8
+  Author: Joseph SARDIN, BigSoundBank.com
+  Source: https://bigsoundbank.com/chimes-dream-8-s2086.html
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: 0.18 to 1.1 s, 245 to 5300 Hz, 0 s loop overlap, 0.47 s tail fade, -29 LUFS, Vorbis
+
+audio/solids/sfx/belfry/grit_01.ogg
+  Title: Footsteps on gravels #1
+  Author: Joseph SARDIN, BigSoundBank.com
+  Source: https://bigsoundbank.com/steps-on-gravels-s0510.html
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: 0.289 to 0.499 s, 105 to 4800 Hz, 0 s loop overlap, 0.09 s tail fade, -28 LUFS, Vorbis
+
+audio/solids/sfx/belfry/grit_02.ogg
+  Title: Footsteps on gravels #1
+  Author: Joseph SARDIN, BigSoundBank.com
+  Source: https://bigsoundbank.com/steps-on-gravels-s0510.html
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: 1.199 to 1.409 s, 105 to 4800 Hz, 0 s loop overlap, 0.09 s tail fade, -28 LUFS, Vorbis
+
+audio/solids/sfx/belfry/grit_03.ogg
+  Title: Footsteps on gravels #1
+  Author: Joseph SARDIN, BigSoundBank.com
+  Source: https://bigsoundbank.com/steps-on-gravels-s0510.html
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: 3.271 to 3.481 s, 105 to 4800 Hz, 0 s loop overlap, 0.09 s tail fade, -28 LUFS, Vorbis
+
+audio/solids/sfx/belfry/grit_04.ogg
+  Title: Footsteps on gravels #1
+  Author: Joseph SARDIN, BigSoundBank.com
+  Source: https://bigsoundbank.com/steps-on-gravels-s0510.html
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: 6.672 to 6.882 s, 105 to 4800 Hz, 0 s loop overlap, 0.09 s tail fade, -28 LUFS, Vorbis
+
+audio/solids/sfx/belfry/grit_05.ogg
+  Title: Footsteps on gravels #1
+  Author: Joseph SARDIN, BigSoundBank.com
+  Source: https://bigsoundbank.com/steps-on-gravels-s0510.html
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: 8.31 to 8.520000000000001 s, 105 to 4800 Hz, 0 s loop overlap, 0.09 s tail fade, -28 LUFS, Vorbis
+
+audio/solids/sfx/belfry/half_plate_01.ogg
+  Title: Footstep of a knight or warrior in full plate armor
+  Author: SmartSound
+  Source: https://www.zapsplat.com/music/footstep-of-a-knight-or-warrior-in-full-plate-armor-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: smartsound_FOLEY_MEDIEVAL_Step_Armor_Fullplate_02.wav, 0.11460 to 0.4240 s, 98 to 4450 Hz, 0.002 s attack and 0.099 s release, target -25 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/half_plate_02.ogg
+  Title: Footstep of a knight or warrior in full plate armor
+  Author: SmartSound
+  Source: https://www.zapsplat.com/music/footstep-of-a-knight-or-warrior-in-full-plate-armor-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: smartsound_FOLEY_MEDIEVAL_Step_Armor_Fullplate_02.wav, 1.60437 to 1.9070 s, 98 to 4450 Hz, 0.002 s attack and 0.097 s release, target -25 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/half_plate_03.ogg
+  Title: Footstep of a knight or warrior in full plate armor
+  Author: SmartSound
+  Source: https://www.zapsplat.com/music/footstep-of-a-knight-or-warrior-in-full-plate-armor-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: smartsound_FOLEY_MEDIEVAL_Step_Armor_Fullplate_02.wav, 3.11573 to 3.4140 s, 98 to 4450 Hz, 0.002 s attack and 0.095 s release, target -25 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/hemp_01.ogg
+  Title: Old Rope Stress Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/old-rope-stress/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_foley_rope_old_thick_movement_twist_stress_creak_001_56433.wav, 0.18000 to 1.0770 s, 90 to 3350 Hz, 0.013 s attack and 0.160 s release, target -29 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/hemp_02.ogg
+  Title: Old Rope Stress Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/old-rope-stress/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_foley_rope_old_thick_movement_twist_stress_creak_002_56434.wav, 0.05800 to 0.9500 s, 90 to 3350 Hz, 0.013 s attack and 0.160 s release, target -29 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/hemp_03.ogg
+  Title: Old Rope Stress Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/old-rope-stress/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_foley_rope_old_thick_movement_twist_stress_creak_003_56435.wav, 0.11100 to 0.8400 s, 90 to 3350 Hz, 0.013 s attack and 0.160 s release, target -29 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/hemp_04.ogg
+  Title: Old Rope Stress Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/old-rope-stress/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_foley_rope_old_thick_movement_twist_stress_creak_004_56436.wav, 0.09000 to 0.9220 s, 90 to 3350 Hz, 0.013 s attack and 0.160 s release, target -29 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/iron_gate_01.ogg
+  Title: Steampunk Machinery and Mechanisms Sound Pack
+  Author: Slava Pogorelsky
+  Source: https://www.zapsplat.com/sound-effect-packs/steampunk-machinery-and-mechanisms/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: METLFric_Rusty Gates Short Squeaky Movement 36_Slava Pogorelsky_SVMM.wav, 0.47200 to 1.0200 s, 90 to 2850 Hz, 0.013 s attack and 0.160 s release, target -26 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/iron_gate_02.ogg
+  Title: Steampunk Machinery and Mechanisms Sound Pack
+  Author: Slava Pogorelsky
+  Source: https://www.zapsplat.com/sound-effect-packs/steampunk-machinery-and-mechanisms/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: MECHLock_Rusty Rotating Clicky Mechanism 05_Slava Pogorelsky_SVMM.wav, 0.49000 to 1.0360 s, 90 to 2850 Hz, 0.013 s attack and 0.160 s release, target -26 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/iron_gate_03.ogg
+  Title: Steampunk Machinery and Mechanisms Sound Pack
+  Author: Slava Pogorelsky
+  Source: https://www.zapsplat.com/sound-effect-packs/steampunk-machinery-and-mechanisms/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: METLMvmt_Rusty Vintage Mechanical Transition 12_Slava Pogorelsky_SVMM.wav, 1.04000 to 1.6610 s, 90 to 2850 Hz, 0.013 s attack and 0.160 s release, target -26 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/links_01.ogg
+  Title: Chains Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/chains/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_industrial_chain_small_wrapped_around_metal_gate_padlock_movement_002_11205.wav, 0.11042 to 0.3850 s, 130 to 5100 Hz, 0.002 s attack and 0.088 s release, target -27 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/links_02.ogg
+  Title: Chains Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/chains/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_industrial_short_but_thick_metal_chain_jingle_rattle_73124.wav, 2.53194 to 2.8240 s, 130 to 5100 Hz, 0.002 s attack and 0.093 s release, target -27 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/links_03.ogg
+  Title: Chains Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/chains/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_industrisl_chain_rattle_clink_drag_with_wood_medieval_78673.wav, 0.05506 to 0.3310 s, 130 to 5100 Hz, 0.002 s attack and 0.088 s release, target -27 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/links_04.ogg
+  Title: Chains Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/chains/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_industrial_chain_small_movements_jingle_58794.wav, 0.41735 to 0.6630 s, 130 to 5100 Hz, 0.002 s attack and 0.079 s release, target -27 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/pallet_01.ogg
+  Title: Drumsticks #1
+  Author: Joseph SARDIN, BigSoundBank.com
+  Source: https://bigsoundbank.com/drumsticks-1-s1488.html
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: 0.002 to 0.162 s, 115 to 2550 Hz, 0 s loop overlap, 0.075 s tail fade, -27 LUFS, Vorbis
+
+audio/solids/sfx/belfry/pallet_02.ogg
+  Title: Drumsticks #1
+  Author: Joseph SARDIN, BigSoundBank.com
+  Source: https://bigsoundbank.com/drumsticks-1-s1488.html
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: 0.503 to 0.663 s, 115 to 2550 Hz, 0 s loop overlap, 0.075 s tail fade, -27 LUFS, Vorbis
+
+audio/solids/sfx/belfry/pallet_03.ogg
+  Title: Drumsticks #1
+  Author: Joseph SARDIN, BigSoundBank.com
+  Source: https://bigsoundbank.com/drumsticks-1-s1488.html
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: 1.004 to 1.164 s, 115 to 2550 Hz, 0 s loop overlap, 0.075 s tail fade, -27 LUFS, Vorbis
+
+audio/solids/sfx/belfry/pallet_04.ogg
+  Title: Drumsticks #1
+  Author: Joseph SARDIN, BigSoundBank.com
+  Source: https://bigsoundbank.com/drumsticks-1-s1488.html
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: 1.502 to 1.662 s, 115 to 2550 Hz, 0 s loop overlap, 0.075 s tail fade, -27 LUFS, Vorbis
+
+audio/solids/sfx/belfry/porcelain_joint_01.ogg
+  Title: Wood Squeaks Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/wood-squeaks/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_foley_wood_rail_turn_squeak_002.wav, 0.09600 to 0.5300 s, 125 to 3200 Hz, 0.013 s attack and 0.139 s release, target -29 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/porcelain_joint_02.ogg
+  Title: Wood Squeaks Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/wood-squeaks/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_foley_wood_squeak_turn_003.wav, 0.08400 to 0.5450 s, 125 to 3200 Hz, 0.013 s attack and 0.148 s release, target -29 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/porcelain_joint_03.ogg
+  Title: Wood Squeaks Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/wood-squeaks/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_foley_wood_squeak_turn_005.wav, 0.09400 to 0.4260 s, 125 to 3200 Hz, 0.013 s attack and 0.106 s release, target -29 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/porcelain_joint_04.ogg
+  Title: Wood Squeaks Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/wood-squeaks/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_foley_wood_squeak_turn_008.wav, 1.02400 to 1.4080 s, 125 to 3200 Hz, 0.013 s attack and 0.123 s release, target -29 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/return_stroke_01.ogg
+  Title: Old mechanical clock, tick tock 1
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/old-mechanical-clock-tick-tock-1/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: household_clock_tick_old_mechanical_001_71575.wav, 1.84696 to 2.1470 s, 85 to 3300 Hz, 0.002 s attack and 0.096 s release, target -27 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/return_stroke_02.ogg
+  Title: Old mechanical clock, tick tock 1
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/old-mechanical-clock-tick-tock-1/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: household_clock_tick_old_mechanical_001_71575.wav, 3.67885 to 3.9700 s, 85 to 3300 Hz, 0.002 s attack and 0.093 s release, target -27 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/return_stroke_03.ogg
+  Title: Old mechanical clock, tick tock 1
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/old-mechanical-clock-tick-tock-1/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: household_clock_tick_old_mechanical_001_71575.wav, 5.51077 to 5.8080 s, 85 to 3300 Hz, 0.002 s attack and 0.095 s release, target -27 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/return_stroke_04.ogg
+  Title: Old mechanical clock, tick tock 1
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/old-mechanical-clock-tick-tock-1/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: household_clock_tick_old_mechanical_001_71575.wav, 9.17458 to 9.4740 s, 85 to 3300 Hz, 0.002 s attack and 0.096 s release, target -27 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/sole_01.ogg
+  Title: Jumping on concrete #1
+  Author: Joseph SARDIN, BigSoundBank.com
+  Source: https://bigsoundbank.com/jumping-on-concrete-1-s1835.html
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: 0.984 to 1.34 s, 62 to 4600 Hz, 0 s loop overlap, 0.16 s tail fade, -24 LUFS, Vorbis
+
+audio/solids/sfx/belfry/sole_02.ogg
+  Title: Jumping on Concrete #2
+  Author: Joseph SARDIN, BigSoundBank.com
+  Source: https://bigsoundbank.com/jumping-on-concrete-2-s1836.html
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: 0.41 to 0.74 s, 62 to 4600 Hz, 0 s loop overlap, 0.14 s tail fade, -24 LUFS, Vorbis
+
+audio/solids/sfx/belfry/wind_key_01.ogg
+  Title: Antique wall clock, metal ratchet mechanism, gear wind up, metal clicks 2
+  Author: SoundBits
+  Source: https://www.zapsplat.com/music/antique-wall-clock-metal-ratchet-mechanism-gear-wind-up-metal-clicks-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: soundbits_CLOCKMech_Wall_Clock_Antique_04_SB_ANT_q7UAP_331.wav, 1.19454 to 1.4360 s, 140 to 3800 Hz, 0.002 s attack and 0.077 s release, target -28 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/wind_key_02.ogg
+  Title: Antique wall clock, metal ratchet mechanism, gear wind up, metal clicks 2
+  Author: SoundBits
+  Source: https://www.zapsplat.com/music/antique-wall-clock-metal-ratchet-mechanism-gear-wind-up-metal-clicks-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: soundbits_CLOCKMech_Wall_Clock_Antique_04_SB_ANT_q7UAP_331.wav, 2.20185 to 2.4460 s, 140 to 3800 Hz, 0.002 s attack and 0.078 s release, target -28 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/wind_key_03.ogg
+  Title: Antique wall clock, metal ratchet mechanism, gear wind up, metal clicks 2
+  Author: SoundBits
+  Source: https://www.zapsplat.com/music/antique-wall-clock-metal-ratchet-mechanism-gear-wind-up-metal-clicks-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: soundbits_CLOCKMech_Wall_Clock_Antique_04_SB_ANT_q7UAP_331.wav, 3.21488 to 3.4600 s, 140 to 3800 Hz, 0.002 s attack and 0.078 s release, target -28 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/wind_key_04.ogg
+  Title: Antique wall clock, metal ratchet mechanism, gear wind up, metal clicks 2
+  Author: SoundBits
+  Source: https://www.zapsplat.com/music/antique-wall-clock-metal-ratchet-mechanism-gear-wind-up-metal-clicks-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: soundbits_CLOCKMech_Wall_Clock_Antique_04_SB_ANT_q7UAP_331.wav, 4.19512 to 4.4460 s, 140 to 3800 Hz, 0.002 s attack and 0.080 s release, target -28 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/wind_key_05.ogg
+  Title: Antique wall clock, metal ratchet mechanism, gear wind up, metal clicks 2
+  Author: SoundBits
+  Source: https://www.zapsplat.com/music/antique-wall-clock-metal-ratchet-mechanism-gear-wind-up-metal-clicks-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: soundbits_CLOCKMech_Wall_Clock_Antique_04_SB_ANT_q7UAP_331.wav, 5.17429 to 5.4240 s, 140 to 3800 Hz, 0.002 s attack and 0.080 s release, target -28 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/winding_drum_01.ogg
+  Title: Chains Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/chains/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_industrial_chain_medium_drag_over_metal_hoist_001_20764.wav, 0.06000 to 0.9450 s, 90 to 4000 Hz, 0.013 s attack and 0.160 s release, target -28 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/winding_drum_02.ogg
+  Title: Chains Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/chains/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_industrial_chain_medium_hoist_pull_over_wood_001_52742.wav, 0.06500 to 0.8680 s, 90 to 4000 Hz, 0.013 s attack and 0.160 s release, target -28 LUFS, 48 kHz Vorbis
+
+audio/solids/sfx/belfry/winding_drum_03.ogg
+  Title: Chains Sound Pack
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/chains/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: zapsplat_industrial_chain_medium_sized_pull_run_over_metal_or_hoist_002_49447.wav, 0.18000 to 1.1300 s, 90 to 4000 Hz, 0.013 s attack and 0.160 s release, target -28 LUFS, 48 kHz Vorbis
 
 audio/solids/sfx/elements/frost/crunch_01.ogg
   Title: zapsplat_nature_ice_crack_004.wav
