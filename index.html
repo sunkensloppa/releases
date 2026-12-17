@@ -3,15 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>sunkensloppa</title>
+<title>Sunkensloppa</title>
+<link rel="icon" href="./seal.png" type="image/png">
+<meta name="theme-color" content="#140e12">
 <style>
   html, body { margin: 0; height: 100%; background: #0c0e17; overflow: hidden; }
   canvas { display: block; width: 100vw; height: 100vh; outline: none; }
-  .overlay {
-    position: fixed; left: 12px; font: 14px/1.4 ui-monospace, monospace;
-    color: #e8e8f0; text-shadow: 0 1px 2px #000; pointer-events: none;
+  .overlay { position: fixed; inset: 0; pointer-events: none; }
+  #status:not([data-frame-status]) {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 1.5rem; overflow-wrap: anywhere; color: #d1b897; text-align: center;
+    background: radial-gradient(ellipse at center, #371c1e, #170e13 45%, #09080c 88%);
+    font: 1rem/1.5 system-ui, sans-serif;
   }
-  #status { top: 10px; }
+  #status:not([data-frame-status])::before {
+    content: "Sunkensloppa"; margin-bottom: 1.2rem; padding: clamp(76px, 15vh, 126px) 0 .6rem;
+    font: bold clamp(23px, 6vw, 56px)/1.2 Georgia, serif; text-transform: uppercase;
+    letter-spacing: .05em; color: #f0dfc4; text-shadow: 0 3px 4px #080305;
+    background: url("./seal.png") no-repeat center top / auto 55%;
+    border-bottom: 1px solid #886139;
+  }
   #status[data-frame-status] {
     width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
   }
@@ -19,17 +30,17 @@
 </head>
 <body>
 <canvas id="game" aria-label="Game. Click tower cards in merge order, then drag a selected card onto an empty tile. Number keys select cards, arrow keys aim, and Enter plays. Right click ground to move your drone. Escape cancels or opens the menu."></canvas>
-<div id="status" class="overlay">loading…</div>
+<div id="status" class="overlay">Loading the game…</div>
 <script type="module">
   const status = document.getElementById('status');
   if (!navigator.gpu) {
     status.textContent = 'This browser does not support WebGPU. Try a current Chrome or Edge.';
   } else {
     try {
-      const game = await import('./pkg/sloppa_td.js?build=eabb7f1918ece10e2b70ce90f8b467235f385876');
+      const game = await import('./pkg/sloppa_td.js?build=1944001f7ae3186af27c720dbbe361be93fe389a');
       await game.default();
     } catch (e) {
-      status.textContent = 'failed to start: ' + e;
+      status.textContent = 'The game could not start. ' + e;
     }
   }
 </script>
