@@ -26,7 +26,7 @@
     status.textContent = 'This browser does not support WebGPU. Try a current Chrome or Edge.';
   } else {
     try {
-      const game = await import('./pkg/sloppa_td.js?build=f77d02969145eed58b4f76b4da1b6e1e0e4c5d72');
+      const game = await import('./pkg/sloppa_td.js?build=eabb7f1918ece10e2b70ce90f8b467235f385876');
       await game.default();
     } catch (e) {
       status.textContent = 'failed to start: ' + e;
