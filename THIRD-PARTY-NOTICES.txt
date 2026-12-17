@@ -39007,7 +39007,7 @@ express Statement of Purpose.
 
 
 ==============================================================================
-Typefaces (3)
+Typefaces (5)
 ==============================================================================
 
 Each typeface the game draws its words with, built into the program, with its designer, source and licence, from assets/fonts/licenses.csv, then each licence text word for word as the typeface ships it.
@@ -39035,6 +39035,22 @@ fonts/barlow_semi_condensed/BarlowSemiCondensed-Medium.ttf
   Source: https://github.com/google/fonts/blob/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/barlowsemicondensed/BarlowSemiCondensed-Medium.ttf
   Licence: OFL-1.1, the text below
   Changed: none: the file is shipped as downloaded
+
+fonts/clocktower/GrimdarkClocktowerGothic.ttf
+  Typeface: Grimdark Clocktower Gothic
+  Designer: Sunkensloppa
+  Copyright: Original project lettering
+  Source: blend/fonts/clocktower/
+  Licence: LicenseRef-Sunkensloppa, the text below
+  Changed: Original Nano Banana 3 sheet with drawn marks and optical spacing
+
+fonts/pencil/BelfryPencil.ttf
+  Typeface: Belfry Pencil
+  Designer: Sunkensloppa
+  Copyright: Original project lettering
+  Source: blend/fonts/pencil/
+  Licence: LicenseRef-Sunkensloppa, the text below
+  Changed: Original Nano Banana 3 sheet with hand-finished letterforms and tabular figures
 
 ------------------------------------------------------------------------------
 The licence of Cinzel, cinzel/OFL.txt
@@ -39330,4 +39346,24 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+------------------------------------------------------------------------------
+The licence of Grimdark Clocktower Gothic, clocktower/LICENSE.txt
+------------------------------------------------------------------------------
+
+Grimdark Clocktower Gothic
+
+Original display lettering for Sunkensloppa. The base lettering was created using Gemini Nano Banana 3. The project provides the outlines, additional characters, spacing and kerning.
+
+Included for use and distribution with Sunkensloppa. This notice does not grant a separate public font licence.
+
+------------------------------------------------------------------------------
+The licence of Belfry Pencil, pencil/LICENSE.txt
+------------------------------------------------------------------------------
+
+Belfry Pencil
+
+Original hand lettering for Sunkensloppa. The base lettering was created using Gemini Nano Banana 3. The project provides the outlines, additional characters, spacing and kerning.
+
+Included for use and distribution with Sunkensloppa. This notice does not grant a separate public font licence.
 
