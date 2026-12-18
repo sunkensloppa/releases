@@ -35563,7 +35563,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ==============================================================================
-Sounds (473)
+Sounds (518)
 ==============================================================================
 
 Each sound the game plays, with where it came from and its licence, from each look's licenses.csv.
@@ -36723,6 +36723,41 @@ audio/solids/sfx/field/chirp_03.ogg
   Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
   Changed: Cut 3.8300 to 3.9600 s, filtered 400 to 8900 Hz, faded, target -26 LUFS, mono 48 kHz Vorbis
 
+audio/solids/sfx/field/coffer_01.ogg
+  Title: zapsplat_foley_wooden_box_containing_small_items_set_down_on_concrete_001_28591.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/wooden-box/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.0350 to 0.2690 s, filtered 85 to 4200 Hz, faded, target -24 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/coffer_02.ogg
+  Title: zapsplat_foley_wooden_box_small_empty_set_down_gently_on_concrete_001_28609.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/wooden-box/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.0090 to 0.1800 s, filtered 85 to 4200 Hz, faded, target -24 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/credit_01.ogg
+  Title: zapsplat_foley_money_pouch_fabric_coin_single_drop_in_15046.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/money-pouch/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.0090 to 0.2430 s, filtered 150 to 7900 Hz, faded, softened peaks, target -22 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/credit_02.ogg
+  Title: zapsplat_foley_money_pouch_fabric_coins_drop_in_001_15053.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/money-pouch/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.0830 to 0.2720 s, filtered 150 to 7900 Hz, faded, softened peaks, target -22 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/credit_03.ogg
+  Title: zapsplat_foley_money_pouch_fabric_coins_drop_in_001_15053.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/money-pouch/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.6330 to 0.8920 s, filtered 150 to 7900 Hz, faded, softened peaks, target -22 LUFS, mono 48 kHz Vorbis
+
 audio/solids/sfx/field/deal_01.ogg
   Title: zapsplat_leisure_playing_card_dealing_table_single_001_20443.wav
   Author: ZapSplat
@@ -36778,6 +36813,27 @@ audio/solids/sfx/field/drag_04.ogg
   Source: https://www.zapsplat.com/sound-effect-packs/wooden-box/
   Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
   Changed: Cut 0.0620 to 0.2020 s, filtered 125 to 7400 Hz, faded, target -25 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/edge_01.ogg
+  Title: zapsplat_leisure_playing_card_single_turn_over_on_table_001_20473.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/playing-cards/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.4240 to 0.5330 s, filtered 150 to 8200 Hz, faded, target -25 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/edge_02.ogg
+  Title: zapsplat_leisure_playing_card_single_turn_over_on_table_003_20475.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/playing-cards/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.3460 to 0.4660 s, filtered 150 to 8200 Hz, faded, target -25 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/edge_03.ogg
+  Title: zapsplat_leisure_playing_card_single_turn_over_on_table_004_20476.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/playing-cards/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.4020 to 0.5220 s, filtered 150 to 8200 Hz, faded, target -25 LUFS, mono 48 kHz Vorbis
 
 audio/solids/sfx/field/embers_01.ogg
   Title: julien_matthey_nature_fire_crackle_spit_flames_fireplace.wav
@@ -36961,6 +37017,27 @@ audio/solids/sfx/field/flutter_04.ogg
   Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
   Changed: Cut 1.9900 to 2.1900 s, filtered 160 to 8800 Hz, faded, target -24 LUFS, mono 48 kHz Vorbis
 
+audio/solids/sfx/field/gather_01.ogg
+  Title: zapsplat_leisure_playing_cards_gather_loose_table_20508.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/playing-cards/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.1810 to 0.4050 s, filtered 120 to 8100 Hz, faded, target -24 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/gather_02.ogg
+  Title: zapsplat_leisure_playing_cards_gather_loose_table_20508.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/playing-cards/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 1.3180 to 1.5600 s, filtered 120 to 8100 Hz, faded, target -24 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/gather_03.ogg
+  Title: zapsplat_leisure_playing_card_single_slide_pass_on_table_20471.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/playing-cards/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.0240 to 0.2760 s, filtered 120 to 8100 Hz, faded, target -24 LUFS, mono 48 kHz Vorbis
+
 audio/solids/sfx/field/halo_01.ogg
   Title: zapsplat_fantasy_magical_mysterious_bright_white_glistening_light_104507.wav
   Author: ZapSplat
@@ -36988,6 +37065,27 @@ audio/solids/sfx/field/halo_04.ogg
   Source: https://www.zapsplat.com/music/magical-and-mysterious-bright-white-light-glistening/
   Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
   Changed: Cut 17.9000 to 18.1900 s, filtered 235 to 7800 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/key_01.ogg
+  Title: soundbits_CLOCKMech_Wall_Clock_Antique_04_SB_ANT_q7UAP_331.wav
+  Author: SoundBits
+  Source: https://www.zapsplat.com/music/antique-wall-clock-metal-ratchet-mechanism-gear-wind-up-metal-clicks-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 1.2100 to 1.3730 s, filtered 109 to 4800 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/key_02.ogg
+  Title: soundbits_CLOCKMech_Wall_Clock_Antique_04_SB_ANT_q7UAP_331.wav
+  Author: SoundBits
+  Source: https://www.zapsplat.com/music/antique-wall-clock-metal-ratchet-mechanism-gear-wind-up-metal-clicks-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 2.2180 to 2.4040 s, filtered 109 to 4800 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/key_03.ogg
+  Title: soundbits_CLOCKMech_Wall_Clock_Antique_04_SB_ANT_q7UAP_331.wav
+  Author: SoundBits
+  Source: https://www.zapsplat.com/music/antique-wall-clock-metal-ratchet-mechanism-gear-wind-up-metal-clicks-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 5.1910 to 5.4700 s, filtered 109 to 4800 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
 
 audio/solids/sfx/field/knock_01.ogg
   Title: soundsnap_424911_impactshort78.wav
@@ -37094,6 +37192,20 @@ audio/solids/sfx/field/piece_01.ogg
   Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
   Changed: Cut 0.0070 to 0.1450 s, filtered 110 to 8600 Hz, faded, softened peaks, target -23 LUFS, mono 48 kHz Vorbis
 
+audio/solids/sfx/field/pole_a_01.ogg
+  Title: impact_wood_pole_hit_wood_002.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/wood-pole-impact-wood-2/
+  Licence: ZapSplat Standard License Agreement (account terms, individual field unverified), https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.0350 to 0.1870 s, filtered 96 to 9400 Hz, faded, softened peaks, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/pole_b_01.ogg
+  Title: impact_wood_pole_hit_wood_003.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/wood-pole-impact-wood-3/
+  Licence: ZapSplat Standard License Agreement (account terms, individual field unverified), https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.0370 to 0.2140 s, filtered 96 to 9400 Hz, faded, softened peaks, target -23 LUFS, mono 48 kHz Vorbis
+
 audio/solids/sfx/field/pouch_01.ogg
   Title: zapsplat_foley_leather_handbag_or_pouch_grab_001_54955.wav
   Author: ZapSplat
@@ -37114,6 +37226,13 @@ audio/solids/sfx/field/pouch_03.ogg
   Source: https://www.zapsplat.com/sound-effect-packs/leather-handbag/
   Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
   Changed: Cut 0.1040 to 0.3080 s, filtered 92 to 8500 Hz, faded, target -24 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/seam_01.ogg
+  Title: zapsplat_food_cracker_chips_unopnened_foil_packet_open_87134.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/opening-a-foil-packet-of-cracker-chips/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 1.0060 to 1.2810 s, filtered 205 to 8800 Hz, faded, softened peaks, target -22 LUFS, mono 48 kHz Vorbis
 
 audio/solids/sfx/field/seeds_01.ogg
   Title: gma_shaker_sprinkle_seeds_cook_garden_02_840.wav
@@ -37157,6 +37276,34 @@ audio/solids/sfx/field/shade_04.ogg
   Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
   Changed: Cut 2.5100 to 2.8400 s, filtered 100 to 4300 Hz, faded, target -22 LUFS, mono 48 kHz Vorbis
 
+audio/solids/sfx/field/shell_01.ogg
+  Title: zapsplat_animals_horse_gallop_hard_ground_coconut_shells_14014.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/horse-galloping-on-hard-ground-created-using-coconut-shells/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.3280 to 0.4530 s, filtered 85 to 7800 Hz, faded, softened peaks, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/shell_02.ogg
+  Title: zapsplat_animals_horse_gallop_hard_ground_coconut_shells_14014.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/horse-galloping-on-hard-ground-created-using-coconut-shells/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.6850 to 0.7570 s, filtered 85 to 7800 Hz, faded, softened peaks, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/shell_03.ogg
+  Title: zapsplat_animals_horse_gallop_hard_ground_coconut_shells_14014.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/horse-galloping-on-hard-ground-created-using-coconut-shells/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 1.1750 to 1.2430 s, filtered 85 to 7800 Hz, faded, softened peaks, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/shell_04.ogg
+  Title: zapsplat_animals_horse_gallop_hard_ground_coconut_shells_14014.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/horse-galloping-on-hard-ground-created-using-coconut-shells/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.8390 to 0.9650 s, filtered 85 to 7800 Hz, faded, softened peaks, target -23 LUFS, mono 48 kHz Vorbis
+
 audio/solids/sfx/field/snap_01.ogg
   Title: zapsplat_food_biscuit_snap_002_21735.wav
   Author: ZapSplat
@@ -37199,6 +37346,27 @@ audio/solids/sfx/field/split_04.ogg
   Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
   Changed: Cut 3.0650 to 3.3500 s, filtered 75 to 8200 Hz, faded, target -24 LUFS, mono 48 kHz Vorbis
 
+audio/solids/sfx/field/spread_01.ogg
+  Title: zapsplat_leisure_playing_cards_deck_spread_out_on_table_001_20500.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/playing-cards/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.1290 to 0.4880 s, filtered 155 to 7350 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/spread_02.ogg
+  Title: zapsplat_leisure_playing_cards_deck_spread_out_on_table_001_20500.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/playing-cards/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 1.2400 to 1.6150 s, filtered 155 to 7350 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/spread_03.ogg
+  Title: zapsplat_leisure_playing_cards_deck_spread_out_on_table_002_20501.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/playing-cards/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.0370 to 0.3820 s, filtered 155 to 7350 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
+
 audio/solids/sfx/field/squeak_01.ogg
   Title: animal_mouse_rat_or_other_rodent_squeaks.wav
   Author: ZapSplat
@@ -37226,6 +37394,27 @@ audio/solids/sfx/field/squeak_04.ogg
   Source: https://www.zapsplat.com/music/mouse-rat-or-other-rodent-squeaking/
   Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
   Changed: Cut 2.8450 to 3.1350 s, filtered 290 to 7400 Hz, faded, target -25 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/stack_01.ogg
+  Title: zapsplat_leisure_playing_cards_hand_place_down_on_table_20509.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/playing-cards/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.0060 to 0.1830 s, filtered 88 to 6500 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/stack_02.ogg
+  Title: zapsplat_leisure_playing_cards_hand_set_down_on_table_20510.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/playing-cards/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.1770 to 0.3560 s, filtered 88 to 6500 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/stack_03.ogg
+  Title: zapsplat_leisure_playing_cards_pack_unopened_set_down_on_wooden_table_001_20519.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/playing-cards/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.0190 to 0.2070 s, filtered 88 to 6500 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
 
 audio/solids/sfx/field/tap_01.ogg
   Title: zapsplat_leisure_playing_card_single_place_down_on_table_001_20464.wav
@@ -37275,6 +37464,97 @@ audio/solids/sfx/field/teeth_03.ogg
   Source: https://www.zapsplat.com/music/large-monster-or-creature-single-bite-crunch-eat-2/
   Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
   Changed: Cut 0.2540 to 0.4450 s, filtered 95 to 9700 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/tooth_01.ogg
+  Title: human_tooth_land_on_wooden_table_001.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/human-tooth-fall-on-wooden-table-1/
+  Licence: ZapSplat Standard License Agreement (account terms, individual field unverified), https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.0150 to 0.1150 s, filtered 280 to 8500 Hz, faded, softened peaks, target -25 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/tooth_02.ogg
+  Title: human_tooth_land_on_wooden_table_001.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/human-tooth-fall-on-wooden-table-1/
+  Licence: ZapSplat Standard License Agreement (account terms, individual field unverified), https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.2190 to 0.3120 s, filtered 280 to 8500 Hz, faded, softened peaks, target -25 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/turn_01.ogg
+  Title: zapsplat_leisure_playing_card_single_turn_over_on_table_001_20473.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/playing-cards/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.0840 to 0.2470 s, filtered 170 to 8800 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/turn_02.ogg
+  Title: zapsplat_leisure_playing_card_single_turn_over_on_table_003_20475.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/playing-cards/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.1450 to 0.2870 s, filtered 170 to 8800 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/turn_03.ogg
+  Title: zapsplat_leisure_playing_card_single_turn_over_on_table_004_20476.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/sound-effect-packs/playing-cards/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.1190 to 0.2860 s, filtered 170 to 8800 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/unbolt_01.ogg
+  Title: zapsplat_foley_metal_latch_lock_or_unlock_hard_001_59520.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/metal-latch-lock-or-unlock-med-hard-1/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.3550 to 0.5490 s, filtered 82 to 6500 Hz, faded, target -22 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/unfurl_01.ogg
+  Title: zapsplat_household_bedsheet_flap_sharp_movement_002_64344.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/bedsheet-duvet-flap-sharpe-movement-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.0760 to 0.3000 s, filtered 560 to 8400 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/unfurl_02.ogg
+  Title: zapsplat_household_bedsheet_flap_sharp_movement_002_64344.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/bedsheet-duvet-flap-sharpe-movement-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.6940 to 0.9560 s, filtered 560 to 8400 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/unfurl_03.ogg
+  Title: zapsplat_household_bedsheet_flap_sharp_movement_002_64344.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/bedsheet-duvet-flap-sharpe-movement-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 1.3800 to 1.6330 s, filtered 560 to 8400 Hz, faded, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/wrap_01.ogg
+  Title: zapsplat_household_bedsheet_flap_sharp_movement_002_64344.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/bedsheet-duvet-flap-sharpe-movement-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.3110 to 0.5220 s, filtered 1020 to 11700 Hz, faded, softened peaks, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/wrap_02.ogg
+  Title: zapsplat_household_bedsheet_flap_sharp_movement_002_64344.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/bedsheet-duvet-flap-sharpe-movement-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 0.9620 to 1.0940 s, filtered 1020 to 11700 Hz, faded, softened peaks, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/wrap_03.ogg
+  Title: zapsplat_household_bedsheet_flap_sharp_movement_002_64344.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/bedsheet-duvet-flap-sharpe-movement-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 1.0950 to 1.2600 s, filtered 1020 to 11700 Hz, faded, softened peaks, target -23 LUFS, mono 48 kHz Vorbis
+
+audio/solids/sfx/field/wrap_04.ogg
+  Title: zapsplat_household_bedsheet_flap_sharp_movement_002_64344.wav
+  Author: ZapSplat
+  Source: https://www.zapsplat.com/music/bedsheet-duvet-flap-sharpe-movement-2/
+  Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
+  Changed: Cut 1.6650 to 1.8950 s, filtered 1020 to 11700 Hz, faded, softened peaks, target -23 LUFS, mono 48 kHz Vorbis
 
 audio/solids/sfx/physical/bolt_bite_01.ogg
   Title: Arrow Impacts Sound Pack (zapsplat_warfare_arrow_whoosh_impact_dirt_001_90137.wav)
@@ -38850,6 +39130,41 @@ audio/solids/ui/loot_contact_03.ogg
   Source: https://www.zapsplat.com/sound-effect-packs/money-pouch/
   Licence: ZapSplat Standard License, https://www.zapsplat.com/license-type/standard-license/
   Changed: zapsplat_foley_money_pouch_fabric_coins_drop_in_002_15054.wav, source 0.26338 to 0.44138 s; mono, 48 kHz; HP 320 Hz and LP 5900 Hz; 3700 Hz softening; 3470 Hz softening; 3240 Hz softening; 3010 Hz softening; 55 ms release; level matched and true-peak limited; Vorbis
+
+audio/solids/ui/shop/chime.ogg
+  Title: TB_hit_B4_v2_1.wav
+  Author: Versilian Studios LLC
+  Source: https://github.com/sgossner/VCSL
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: Cut 0 to 358 ms, filtered 96 to 3700 Hz, 179 ms release, exponential decay, target -25 LUFS, mono 48 kHz Vorbis
+
+audio/solids/ui/shop/crown.ogg
+  Title: glock_soft_G4_01.wav
+  Author: Versilian Studios LLC
+  Source: https://github.com/sgossner/VCSL
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: Cut 0 to 325 ms, filtered 96 to 4300 Hz, 145 ms release, exponential decay, target -26 LUFS, mono 48 kHz Vorbis
+
+audio/solids/ui/shop/seal.ogg
+  Title: cards-pack-open-1.ogg
+  Author: Kenney (www.kenney.nl)
+  Source: https://kenney.nl/assets/casino-audio
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: Cut 376 to 503 ms, filtered 96 to 9600 Hz, 35 ms release, target -25 LUFS, mono 48 kHz Vorbis
+
+audio/solids/ui/shop/token.ogg
+  Title: chips-collide-2.ogg
+  Author: Kenney (www.kenney.nl)
+  Source: https://kenney.nl/assets/casino-audio
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: Cut 26 to 129 ms, filtered 96 to 7100 Hz, 30 ms release, target -25 LUFS, mono 48 kHz Vorbis
+
+audio/solids/ui/shop/toll.ogg
+  Title: TB_hit_E4_v2_1.wav
+  Author: Versilian Studios LLC
+  Source: https://github.com/sgossner/VCSL
+  Licence: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changed: Cut 0 to 385 ms, filtered 96 to 3300 Hz, 192 ms release, exponential decay, target -25 LUFS, mono 48 kHz Vorbis
 
 audio/solids/ui/unseat_switch_01.ogg
   Title: Button Sounds Sound Pack (zapsplat_household_plastic_button_click_electronic_device_press_release_fast_001_81186.wav)
