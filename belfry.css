@@ -1,0 +1,232 @@
+@font-face {
+  font-family: Clocktower;
+  src: url("./belfry/clocktower.woff2") format("woff2");
+  font-display: swap;
+}
+
+html, body { margin: 0; height: 100%; background: #0c0910; overflow: hidden }
+#game { display: block; width: 100vw; height: 100vh; outline: none }
+#status:not([data-frame-status]) {
+  position: fixed; inset: 0; display: grid; place-content: center;
+  background: #0c0910; color: #ffe5b0; text-align: center; padding: 2rem;
+}
+#status[data-frame-status], body:has(#belfry) #status {
+  position: absolute; inset: 0; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden;
+}
+#belfry {
+  --u: min(.1vh, .132vw);
+  position: fixed; inset: 0; isolation: isolate; overflow: hidden;
+  background: #130d16; color: #ffe5ac; font-family: Clocktower, Georgia, serif;
+  display: grid; place-items: center; user-select: none; touch-action: manipulation;
+}
+#belfry[data-stage=ready] { opacity: 0; transition: opacity .39s .14s ease-in; pointer-events: none }
+.room, .veil, .shafts, .motes { position: absolute; inset: 0; pointer-events: none }
+.room {
+  background: #20131b url("./belfry/room.webp") center 43% / cover;
+  image-rendering: pixelated; animation: breathe 34s ease-in-out infinite alternate;
+}
+.veil {
+  background:
+    linear-gradient(to bottom, #090710c9, #0f091437 24%, #100b1300 48%, #0d0711c7 82%, #090711f5),
+    radial-gradient(ellipse 40% 70%, #110914ed 26%, #180e19b0 57%, #1a0c1130 90%),
+    radial-gradient(ellipse 68% 72%, transparent 43%, #0c0912cb);
+}
+.shafts {
+  background: radial-gradient(ellipse 44% 57% at 25% 20%, #fff6aacc, transparent 73%);
+  mix-blend-mode: screen; animation: light 6.7s ease-in-out infinite alternate;
+}
+.motes i {
+  position: absolute; width: max(2px, .28vh); aspect-ratio: 1; background: #ffdf91; opacity: 0;
+  box-shadow: 0 0 6px 1px #ff7a09; animation: drift 9s linear infinite;
+}
+.mount {
+  position: relative; width: min(100%, calc(1030 * var(--u))); height: calc(1000 * var(--u));
+  text-align: center; animation: reveal .56s ease-out;
+}
+h1 {
+  position: absolute; margin: 0; top: 6%; left: 0; width: 100%;
+  font-size: calc(99 * var(--u)); font-weight: normal; line-height: 1.25; text-transform: uppercase;
+  letter-spacing: .036em; color: transparent; background-clip: text;
+  background-image: linear-gradient(#fffbd6 14%, #ffe292 35%, #e6a950 55%, #ffe6a3 61%, #b46322 83%);
+  filter: drop-shadow(0 .038em #613219) drop-shadow(0 .064em #130915) drop-shadow(0 4px 10px #060004);
+}
+.machine {
+  position: absolute; top: 44.5%; left: 50%; width: calc(452 * var(--u)); aspect-ratio: 1;
+  transform: translate(-50%, -50%); font-size: calc(452 * var(--u));
+  filter: drop-shadow(0 .016em .008em #09040b) drop-shadow(0 .005em .027em #06020ac9);
+}
+.machine > *, .train > i, .under-glass i { position: absolute; pointer-events: none }
+.train { width: 100%; height: 100%; top: 0; left: 0; isolation: isolate }
+.east { transform: scaleX(-1) }
+.train::before, .train::after, .bridge {
+  content: ""; position: absolute; top: 51.45%; left: 2.5%; width: 30.2%; height: 2.1%;
+  border-radius: 10% / 50%; transform-origin: 0 50%; transform: rotate(220deg); z-index: -1;
+  background: linear-gradient(#432018, #e1a652 16%, #623217 30%, #311817 55%, #b27b36 86%, #2b1112);
+  box-shadow: 0 0 0 .004em #1c1014;
+}
+.train::after { transform: rotate(140deg); width: 28% }
+.bridge { transform: rotate(0deg); width: 32%; height: 4.5%; top: 50.25% }
+.train i, .under-glass i {
+  background: url("./belfry/wheel.webp") center / contain no-repeat;
+  aspect-ratio: 1; animation: turn 24s linear infinite;
+}
+.train i::after {
+  content: ""; position: absolute; inset: 43%; border-radius: 50%;
+  background: url("./belfry/ruby.webp") center / contain no-repeat;
+  animation: turn 24s linear infinite reverse;
+}
+.train i:first-of-type { width: 41%; left: -18%; top: 32%; z-index: 1 }
+.train i:not(:first-of-type)::after { animation: reverse-turn 24s linear infinite reverse }
+.train i:nth-of-type(2) {
+  width: 26%; left: -33.6%; top: 20.1%;
+  animation: reverse-turn 24s linear infinite; filter: brightness(.86);
+}
+.train i:nth-of-type(3) {
+  width: 22%; left: -30%; top: 59.6%;
+  animation: reverse-turn 24s linear infinite; filter: brightness(.85);
+}
+.face { inset: 0; background: url("./belfry/dial.webp") center / contain no-repeat }
+.under-glass {
+  inset: 24%; border-radius: 50%; overflow: hidden; opacity: .48;
+  box-shadow: inset 0 0 0 .003em #d79f58; background: #0c080c;
+}
+.under-glass i:nth-child(1) { width: 73%; top: 36%; left: -5%; animation-duration: 17s }
+.under-glass i:nth-child(2) { width: 54%; top: 3%; left: 43%; animation: reverse-turn 12.6s infinite linear }
+.under-glass i:nth-child(3) { width: 45%; top: -5%; left: -4%; animation-duration: 10.48s }
+.under-glass::after {
+  content: ""; position: absolute; inset: 0; border-radius: 50%;
+  background: radial-gradient(ellipse, transparent 48%, #120b12ec 89%);
+}
+.hours {
+  inset: 0; color: #ffe5a9; text-shadow: 0 1px 3px #0c0403;
+  background: radial-gradient(circle closest-side, transparent 51%, #100b10ea 54%, #100b10eb 62%, transparent 65%);
+}
+.hours span {
+  position: absolute; top: 50%; left: 50%; font: bold .046em/1 Georgia, serif;
+  transform: translate(-50%, -50%) rotate(var(--angle)) translateY(-6.37em) rotate(calc(-1 * var(--angle)));
+}
+.orbit { width: 52%; left: 24%; top: 24%; transform: rotate(-90deg) }
+#stages { transition: stroke-dashoffset .68s ease; filter: drop-shadow(0 0 1px #ff8c16) }
+.arm {
+  left: 50%; bottom: 50%; background: url("./belfry/lance.webp") top center / contain no-repeat;
+  aspect-ratio: 92 / 480; transform-origin: 50% 90.833%;
+  filter: drop-shadow(2px 3px 2px #08020b) drop-shadow(0 0 1px #3d2109);
+}
+.hour { height: 23%; transform: translate(-50%,9.167%) rotate(-63deg); animation: hour 216s linear infinite }
+.minute { height: 30%; transform: translate(-50%,9.167%) rotate(28deg); animation: minute 18s linear infinite }
+.jewel, .pendulum i {
+  background: url("./belfry/ruby.webp") center / cover; border-radius: 50%;
+  box-shadow: 0 2px 3px #230c03, 0 0 .03em #ff8c214d;
+}
+.jewel { inset: 43.7%; animation: pulse 1.8s ease-in-out infinite }
+.gleam {
+  left: 24%; top: 11%; width: 9%; height: 9%;
+  background: radial-gradient(ellipse 6% 50%, #fffbd3, transparent),
+              radial-gradient(ellipse 50% 6%, #fffbd3, transparent),
+              radial-gradient(circle, white 1%, #ffb23399 14%, transparent 60%);
+  animation: flash 6s infinite;
+}
+.pendulum {
+  width: 1.9%; left: 49.05%; top: 50%; height: 59%;
+  transform-origin: 50% 0; animation: rock 1.8s cubic-bezier(.37,0,.63,1) infinite alternate;
+  background: linear-gradient(to right, #3a1d11, #fed281 23%, #a65c21 39%, #fec872 79%, #49230e);
+}
+.pendulum i {
+  position: absolute; width: 5.4em; height: 5.4em; font-size: .02em; bottom: -2.7em;
+  left: 50%; transform: translateX(-50%); outline: .35em double #c18a45;
+}
+.meter {
+  position: absolute; left: 50%; transform: translateX(-50%); top: 79%; width: calc(650 * var(--u));
+  text-shadow: 0 .09em .08em #08040c, 0 0 .25em black;
+}
+.rail { position: relative; width: 100%; height: calc(57 * var(--u)); filter: drop-shadow(0 3px 5px #080309) }
+.rail::before, .rail::after {
+  content: ""; position: absolute; top: 0; height: 100%; aspect-ratio: 190/166; background: center / contain no-repeat;
+}
+.rail::before { left: 0; background-image: url("./belfry/left.webp") }
+.rail::after { right: 0; background-image: url("./belfry/right.webp") }
+#progress {
+  position: absolute; left: 9%; width: 82%; top: 22%; height: 56%; overflow: hidden;
+  background: #140c11; border-block: max(1px,calc(3 * var(--u))) solid #ac7036;
+  box-shadow: inset 0 0 0 2px #442612, 0 1px #ffd986, 0 -1px #ffe098, 0 0 0 4px #1c0f0c; box-sizing: border-box;
+}
+#progress::after {
+  content: ""; position: absolute; inset: 0;
+  background: repeating-linear-gradient(90deg, transparent 0 calc(8.33333% - 2px), #27100baf calc(8.33333% - 2px) 8.33333%);
+  box-shadow: inset 0 0 0 2px #1e0b12, inset 0 0 .32rem #210a04;
+}
+#gold, .shine { position: absolute; inset: 0 }
+#gold {
+  transform-origin: left; transform: scaleX(0); transition: transform .14s linear;
+  background: linear-gradient(#f3a02d, #ffefab 21%, #ffbe41 42%, #da6911 73%, #fc9f17);
+}
+.shine {
+  opacity: .26; background: linear-gradient(100deg, transparent 32%, #ffdc76 49%, #fffacf 50%, #ffc740 51%, transparent 68%);
+  animation: shine 2.4s linear infinite;
+}
+#progress:not([aria-valuenow]) #gold { transform: scaleX(1)!important; opacity: .44 }
+#progress:not([aria-valuenow]) .shine { opacity: 1 }
+.reading {
+  display: flex; align-items: baseline; justify-content: center; gap: .7em; margin-bottom: .24em;
+  color: #ffdda0; font-size: max(16px, calc(30 * var(--u))); letter-spacing: .055em;
+}
+#amount:not(:empty)::before { content: "◆"; padding-right: 1em; color: #d49c4d; font: .52em Georgia; vertical-align: .27em }
+#amount { font-variant-numeric: tabular-nums; color: #fff2c2 }
+button {
+  font: inherit; font-size: clamp(15px, 2.1vh, 24px); letter-spacing: .05em; color: #f7d79f;
+  border: 1px solid #845530; border-radius: 3px; padding: .45em .9em; cursor: pointer;
+  background: linear-gradient(#2a1715ec, #140d11); box-shadow: 0 0 0 2px #100909, inset 0 0 0 2px #271713;
+}
+button:hover, button:focus-visible { border-color: #ffdb8a; color: #ffedba; box-shadow: 0 0 12px #eb89224d }
+button:focus-visible { outline: 2px solid #ffdb8a; outline-offset: 4px }
+#sound:not([hidden]) {
+  position: absolute; right: max(1.5rem,env(safe-area-inset-right)); bottom: max(1.5rem,env(safe-area-inset-bottom));
+  display: flex; align-items: center; gap: .5em;
+}
+#sound[aria-pressed=false] .voice, #sound[aria-pressed=true] .quiet { display: none }
+#sound:disabled { opacity: .72; cursor: default }
+#belfry[data-stage=error] .meter { top: 73%; width: min(92vw, 640px) }
+#belfry[data-stage=error] :is(.reading, .rail, .pendulum) { display: none }
+.failure p {
+  margin: 0 0 1em; font: 1rem/1.45 system-ui,sans-serif; overflow-wrap: anywhere; user-select: text;
+  max-height: 13vh; overflow: auto; color: #fff0c4;
+}
+noscript { position: absolute; bottom: 10%; padding: 1rem; background: #120a10 }
+@keyframes reveal { from { opacity: 0; transform: translateY(2%) } }
+@keyframes breathe { to { transform: scale(1.06) } }
+@keyframes light { from { opacity: .18 } to { opacity: .52 } }
+@keyframes drift {
+  0% { opacity: 0; transform: translate(0,12vh) }
+  24%,66% { opacity: .82 }
+  100% { opacity: 0; transform: translate(8vh,-16vh) }
+}
+@keyframes turn { to { transform: rotate(1turn) } }
+@keyframes reverse-turn { from { transform: rotate(10deg) } to { transform: rotate(-350deg) } }
+@keyframes rock { 0%,100% { transform: rotate(-13deg) } 50% { transform: rotate(13deg) } }
+@keyframes hour { to { transform: translate(-50%,9.167%) rotate(297deg) } }
+@keyframes minute { to { transform: translate(-50%,9.167%) rotate(388deg) } }
+@keyframes pulse { 50% { filter: brightness(1.34) } }
+@keyframes flash {
+  0%,35%,57%,100% { transform: scale(.35); opacity: 0 }
+  45% { transform: scale(1.15); opacity: 1 }
+}
+@keyframes shine { from { transform: translateX(-78%) } to { transform: translateX(78%) } }
+@media (max-aspect-ratio: 3/4) {
+  #belfry { --u: min(.094vh, .136vw) }
+  .mount { height: min(93vh, calc(1220 * var(--u))) }
+  .meter { top: 76% }
+  .train i:not(:first-of-type), .train::before, .train::after { display: none }
+  .room { background-position: 43% center }
+  .reading { font-size: max(16px, calc(35 * var(--u))) }
+}
+@media (max-height: 540px) {
+  #sound:not([hidden]) { bottom: .75rem; right: .75rem; padding: .45em }
+  #sound span { display: none }
+  .failure p { font-size: 14px; margin-bottom: .4em }
+}
+#belfry:is(.still, [data-stage=error]) .train i::after,
+#belfry:is(.still, [data-stage=error]) * { animation: none; transition: none }
+#belfry.still { transition: none }
+@media (prefers-reduced-motion: reduce) {
+  #belfry, #belfry *, #belfry .train i::after { animation: none; transition: none }
+}

@@ -1,0 +1,5 @@
+Grimdark Clocktower Gothic
+
+Original display lettering for Sunkensloppa. The base lettering was created using Gemini Nano Banana 3. The project provides the outlines, additional characters, spacing and kerning.
+
+Included for use and distribution with Sunkensloppa. This notice does not grant a separate public font licence.
